@@ -369,23 +369,6 @@
   width={124}
   height={44}
   gradientStops={[
-    { offset: '0%', color: '#b57af9' },
-    { offset: '30%', color: '#000000' },
-    { offset: '60%', color: '#9d6bf0' },
-    { offset: '80%', color: '#000000' },
-    { offset: '100%', color: '#c89dfb' },
-  ]}
-/>
-```
-
-```aurora width=124 height=44 link="https://x.com/ezajaeja_" inline align=center
-<SocialMediaButton
-  icon="icons/x-icon.svg"
-  text="X.com"
-  backgroundColor="#000000"
-  width={124}
-  height={44}
-  gradientStops={[
     { offset: '0%', color: '#818cf8' },
     { offset: '30%', color: '#000000' },
     { offset: '60%', color: '#9298f8' },
@@ -412,19 +395,19 @@
 />
 ```
 
-```aurora width=112 height=44 link="mailto:raesya.dev@gmail.com" inline align=center
+```aurora width=88 height=44 link="https://x.com/ezajaeja_" inline align=center
 <SocialMediaButton
-  icon="icons/gmail-icon.svg"
-  text="Email"
+  icon="icons/x-icon.svg"
+  text="X"
   backgroundColor="#000000"
-  width={112}
+  width={88}
   height={44}
   gradientStops={[
-    { offset: '0%', color: '#d855f7' },
+    { offset: '0%', color: '#b57af9' },
     { offset: '30%', color: '#000000' },
-    { offset: '60%', color: '#b557e8' },
+    { offset: '60%', color: '#9d6bf0' },
     { offset: '80%', color: '#000000' },
-    { offset: '100%', color: '#cc6ef9' },
+    { offset: '100%', color: '#c89dfb' },
   ]}
 />
 ```
@@ -442,6 +425,23 @@
     { offset: '60%', color: '#fb7eb8' },
     { offset: '80%', color: '#000000' },
     { offset: '100%', color: '#f06aae' },
+  ]}
+/>
+```
+
+```aurora width=112 height=44 link="mailto:raesya.dev@gmail.com" inline align=center
+<SocialMediaButton
+  icon="icons/gmail-icon.svg"
+  text="Email"
+  backgroundColor="#000000"
+  width={112}
+  height={44}
+  gradientStops={[
+    { offset: '0%', color: '#d855f7' },
+    { offset: '30%', color: '#000000' },
+    { offset: '60%', color: '#b557e8' },
+    { offset: '80%', color: '#000000' },
+    { offset: '100%', color: '#cc6ef9' },
   ]}
 />
 ```
