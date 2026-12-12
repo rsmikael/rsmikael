@@ -112,7 +112,7 @@
      {github.user.bio || 'Informatics student learning to build meaningful things with code. Interested in Web Dev & AI.'}
    </div>
    <div style={{ display:'flex', gap:8, marginTop:4 }}>
-     {['TypeScript', 'React', 'Python', 'AI'].map(function(tag) {
+     {['AI & Intelligent Systems', 'Big Data', 'Python', 'TypeScript', 'React'].map(function(tag) {
        return (
          <div key={tag} style={{
            display:'flex', padding:'4px 12px', borderRadius:20,
@@ -234,7 +234,109 @@
 })()
 ```
 
-```aurora width=860 height=168
+```aurora width=860 height=156
+(function() {
+ var pillars = [
+   { label: 'Intelligent Models', color: '#a78bfa' },
+   { label: 'Smart Applications', color: '#60a5fa' },
+   { label: 'Big Data Processing', color: '#38bdf8' },
+ ];
+
+ return (
+   <div style={{
+     width: '100%', height: '100%',
+     background: '#08080c',
+     display: 'flex', flexDirection: 'column', justifyContent: 'center',
+     fontFamily: 'Inter', padding: '20px 32px', gap: 10,
+     borderRadius: 16, border: '1px solid rgba(110,80,220,0.18)',
+     position: 'relative', overflow: 'hidden',
+   }}>
+
+     <style>
+       {`
+         @keyframes float-slow {
+           0%, 100% { transform: translateX(0px); opacity: 0.78; }
+           50% { transform: translateX(300px); opacity: 1.15; }
+         }
+         @keyframes float-medium {
+           0%, 100% { transform: translateX(0px); opacity: 0.7; }
+           50% { transform: translateX(-240px); opacity: 1.05; }
+         }
+         @keyframes float-fast {
+           0%, 100% { transform: translateX(0px); opacity: 0.85; }
+           50% { transform: translateX(180px); opacity: 0.6; }
+         }
+         @keyframes float-wave {
+           0%, 100% { transform: translateX(0px); opacity: 0.65; }
+           50% { transform: translateX(-160px); opacity: 0.95; }
+         }
+         #focus-glow-1 { animation: float-slow 10s ease-in-out infinite; }
+         #focus-glow-2 { animation: float-medium 13s ease-in-out infinite; }
+         #focus-glow-3 { animation: float-fast 9s ease-in-out infinite; }
+         #focus-glow-4 { animation: float-wave 14s ease-in-out infinite; }
+       `}
+     </style>
+
+     <svg width="860" height="156" style={{ position: 'absolute', top: 0, left: 0 }}>
+       <defs>
+         <radialGradient id="fg1" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(115,25,220,0.62)" />
+           <stop offset="45%" stopColor="rgba(85,15,175,0.25)" />
+           <stop offset="70%" stopColor="rgba(85,15,175,0)" />
+         </radialGradient>
+         <radialGradient id="fg2" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(45,80,255,0.52)" />
+           <stop offset="45%" stopColor="rgba(25,55,210,0.20)" />
+           <stop offset="70%" stopColor="rgba(25,55,210,0)" />
+         </radialGradient>
+         <radialGradient id="fg3" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(0,175,245,0.42)" />
+           <stop offset="70%" stopColor="rgba(0,175,245,0)" />
+         </radialGradient>
+         <radialGradient id="fg4" cx="50%" cy="50%" r="50%">
+           <stop offset="0%" stopColor="rgba(145,40,235,0.40)" />
+           <stop offset="70%" stopColor="rgba(145,40,235,0)" />
+         </radialGradient>
+       </defs>
+       <ellipse id="focus-glow-1" cx="190" cy="166" rx="250" ry="145" fill="url(#fg1)" />
+       <ellipse id="focus-glow-2" cx="460" cy="170" rx="230" ry="140" fill="url(#fg2)" />
+       <ellipse id="focus-glow-3" cx="670" cy="168" rx="190" ry="125" fill="url(#fg3)" />
+       <ellipse id="focus-glow-4" cx="350" cy="176" rx="170" ry="115" fill="url(#fg4)" />
+     </svg>
+
+     <div style={{ display:'flex', fontSize:10, fontWeight:700, color:'rgba(155,140,210,0.55)', letterSpacing:'3px' }}>
+       ACADEMIC FOCUS
+     </div>
+     <div style={{ display:'flex', alignItems:'center', gap:10 }}>
+       <div style={{
+         width: 8, height: 8, borderRadius: 4,
+         background: 'linear-gradient(135deg, #a78bfa, #38bdf8)',
+         flexShrink: 0,
+       }} />
+       <div style={{ display:'flex', fontSize:19, fontWeight:800, color:'#ffffff', letterSpacing:'-0.3px', lineHeight:1.1 }}>
+         Artificial Intelligence &amp; Intelligent Systems
+       </div>
+     </div>
+     <div style={{ display:'flex', fontSize:13.5, color:'rgba(195,185,245,0.82)', fontWeight:400, lineHeight:1.4 }}>
+       Developing intelligent models and smart applications, including large-scale data processing (Big Data).
+     </div>
+     <div style={{ display:'flex', gap:8, marginTop:2 }}>
+       {pillars.map(function(p) {
+         return (
+           <div key={p.label} style={{
+             display:'flex', padding:'4px 12px', borderRadius:6,
+             background: p.color + '16', border:'1px solid ' + p.color + '38',
+             color:'rgba(225,220,255,0.9)', fontSize:11.5, fontWeight:600,
+           }}>{p.label}</div>
+         );
+       })}
+     </div>
+   </div>
+ );
+})()
+```
+
+```aurora width=860 height=204
 (function() {
  var detectedLangs = (github.languages || []).map(function(l) { return l.name; });
  var coreLangs = ['TypeScript', 'JavaScript', 'Python', 'HTML', 'CSS'];
@@ -245,13 +347,14 @@
  var categories = [
    { title: 'Languages', color: '#a78bfa', items: topLangs },
    { title: 'Frameworks', color: '#60a5fa', items: ['React', 'Next.js', 'Tailwind CSS', 'FastAPI', 'Node.js'] },
+   { title: 'AI & Data', color: '#38bdf8', items: ['Machine Learning', 'AI Applications', 'Big Data', 'Data Processing', 'NumPy', 'Jupyter'] },
  ];
 
  return (
    <div style={{
      width: '100%', height: '100%',
      background: '#08080c',
-     display: 'flex', flexDirection: 'column',
+     display: 'flex', flexDirection: 'column', justifyContent: 'center',
      fontFamily: 'Inter', padding: '18px 32px', gap: 14,
      borderRadius: 16, border: '1px solid rgba(110,80,220,0.18)',
      position: 'relative', overflow: 'hidden',
@@ -293,7 +396,7 @@
        `}
      </style>
 
-     <svg width="860" height="168" style={{ position: 'absolute', top: 0, left: 0 }}>
+     <svg width="860" height="204" style={{ position: 'absolute', top: 0, left: 0 }}>
        <defs>
          <radialGradient id="g1" cx="50%" cy="50%" r="50%">
            <stop offset="0%" stopColor="rgba(115,20,215,0.68)" />
@@ -323,22 +426,22 @@
            <stop offset="70%" stopColor="rgba(60,80,255,0)" />
          </radialGradient>
        </defs>
-       <ellipse id="glow-1" cx="170" cy="168" rx="260" ry="170" fill="url(#g1)" />
-       <ellipse id="glow-2" cx="320" cy="178" rx="220" ry="140" fill="url(#g2)" />
-       <ellipse id="glow-3" cx="460" cy="178" rx="190" ry="130" fill="url(#g3)" />
-       <ellipse id="glow-4" cx="590" cy="188" rx="160" ry="110" fill="url(#g4)" />
-       <ellipse id="glow-5" cx="750" cy="188" rx="140" ry="100" fill="url(#g5)" />
-       <ellipse id="glow-6" cx="420" cy="138" rx="100" ry="80" fill="url(#g6)" />
+       <ellipse id="glow-1" cx="170" cy="204" rx="260" ry="170" fill="url(#g1)" />
+       <ellipse id="glow-2" cx="320" cy="214" rx="220" ry="140" fill="url(#g2)" />
+       <ellipse id="glow-3" cx="460" cy="214" rx="190" ry="130" fill="url(#g3)" />
+       <ellipse id="glow-4" cx="590" cy="224" rx="160" ry="110" fill="url(#g4)" />
+       <ellipse id="glow-5" cx="750" cy="224" rx="140" ry="100" fill="url(#g5)" />
+       <ellipse id="glow-6" cx="420" cy="174" rx="100" ry="80" fill="url(#g6)" />
      </svg>
 
      <div style={{ display:'flex', fontSize:10, fontWeight:700, color:'rgba(155,140,210,0.5)', letterSpacing:'3px' }}>
        TECH STACK
      </div>
-     <div style={{ display:'flex', flexDirection:'column', gap:14 }}>
+     <div style={{ display:'flex', flexDirection:'column', gap:12 }}>
        {categories.map(function(cat) {
          return (
            <div key={cat.title} style={{ display:'flex', alignItems:'center', gap:16 }}>
-             <div style={{ display:'flex', fontSize:10, fontWeight:700, color:cat.color, letterSpacing:'1px', width:80 }}>
+             <div style={{ display:'flex', fontSize:10, fontWeight:700, color:cat.color, letterSpacing:'1px', width:84 }}>
                {cat.title.toUpperCase()}
              </div>
              <div style={{ display:'flex', flexWrap:'wrap', gap:7 }}>
